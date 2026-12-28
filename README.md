@@ -1,5 +1,7 @@
 # Excel HTML Dashboard Add-in
 
+English | [简体中文](./README.zh-CN.md)
+
 > A powerful Excel Office Add-in that allows you to directly embed and display HTML dashboard reports within Excel worksheets.
 
 ## 📋 Project Overview
